@@ -1,20 +1,29 @@
 # WoodyToys - Travail de groupe
 
-##Cahier des Charges
+## Cahier des Charges
 
-###Mise en place d'un serveur Web
+### Mise en place d'un serveur Web
 * Un site de vente en B2B (b2b.woodytoys.be)
 * Un site de vitrine présentant ses produits (www.woodytoys.be)
 * Réseau intranet accessible depuis le réseau interne (pour la gestion en général)
-###Mise en place d'un serveur DNS
+### Mise en place d'un serveur DNS
 * SOA accessible depuis l'extérieur
 * Résolveur accessible uniquement au réseau interne
-###Mise en place d'un serveur Mail
+### Mise en place d'un serveur Mail
 * Adresse mail pour chaque employé (nom.prenom@woodytoys.be)
 * Adresses mail génériques : 
-** contact@woodytoys.be redirigée chez la secrétaire
-** b2b@woodytoys.be redirigée chez les commerciaux 
-###Mise en place de la VoIP
+* contact@woodytoys.be redirigée chez la secrétaire
+* b2b@woodytoys.be redirigée chez les commerciaux 
+### Mise en place de la VoIP
+* Ajout d'un service de VoIP
+* L'entreprise doit être accessible depuis Internet (les appels doivent aboutir sur le poste de la secrétaire)
+* Les ouvriers travaillant à l'atelier disposent d'un poste de téléphonie IP, ils peuvent joindre les autres départements internes
+* La secrétaire dispose d'un PC sur lequel se trouve un softphone lui permettant de contacter n'importe qui
+* Le service comptable : réparti dans deux bureaux, il dispose d'un numéro unique permettant de joindre le premier comptable disponible ainsi que d'un numéro spécifique par bureau. Les comptables peuvent joindre l'extérieur et tout le monde en interne à l'exception du directeur.
+* Les commerciaux : ils peuvent joindre l'extérieur et tout le monde en interne à l'exception du directeur. Ils disposent de smartphones avec lesquels ils peuvent téléphoner en déplacement.
+* La direction : un numéro qui peut joindre tous les autres postes internes ainsi que l'extérieur. Ce numéro ne peut pas être joint directement, les appels devant transiter par la secrétaire.
+* Tous les employés doivent être équipés d'une boîte vocale
+* Fusion de deux réseaux téléphoniques potentielle, nous devons donc mettre en place la VoIP de manière à minimiser les changements entre les deux réseaux, ET les deux sites doivent pouvoir se contacter en utilisant le nouveau plan d'adressage
 
 
 
