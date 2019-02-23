@@ -7,7 +7,7 @@
 * Un site de vitrine présentant ses produits (www.woodytoys.be)
 * Réseau intranet accessible depuis le réseau interne (pour la gestion en général)
 ### Mise en place d'un serveur DNS
-* SOA accessible depuis l'extérieur
+* SOA accessible depuis l'extérieur (donc interne et externe)
 * Résolveur accessible uniquement au réseau interne
 ### Mise en place d'un serveur Mail
 * Adresse mail pour chaque employé (nom.prenom@woodytoys.be)
@@ -28,6 +28,13 @@
 ## Schéma logique 
 
 ![Diagramme Logique](https://i.imgur.com/4Exq3Lo.png)
+
+### Commentaires : 
+* Chaque serveur dans la DMZ représente en réalité un service qui tournera sur nos serveurs OVH. Ces services sont : Web (vitrine, vente, et intranet), DNS (SOA interne et externe, et résolveur), Mail et VoIP
+* Le serveur hébergeant la base de données ne se situe pas dans la DMZ car celui ci ne doit pas (et ne peut pas être contacté depuis l'extérieur)
+* Les différents départements sont intégrés via différents VLANS (Atelier, Comptabilité, Commerciaux, et Direction)
+
+ 
 
 
 
