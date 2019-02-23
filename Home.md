@@ -25,6 +25,9 @@
 * Tous les employés doivent être équipés d'une boîte vocale
 * Fusion de deux réseaux téléphoniques potentielle, nous devons donc mettre en place la VoIP de manière à minimiser les changements entre les deux réseaux, ET les deux sites doivent pouvoir se contacter en utilisant le nouveau plan d'adressage
 
+## Schéma logique 
+
+![Diagramme Logique](https://imgur.com/a/kzfUVNQ)
 
 
 
