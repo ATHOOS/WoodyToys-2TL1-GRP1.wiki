@@ -1,30 +1,21 @@
 # WoodyToys - Travail de groupe
 
-## Module 1 - Web & DNS
-### Services Web
-  * #### Installation
-  * #### Configuration
-  * #### Maintenance
-  * #### Validation/Monitoring
-  * #### Troubleshooting
-### Services DNS
-  * #### Installation
-  * #### Configuration
-  * #### Maintenance
-  * #### Validation/Monitoring
-  * #### Troubleshooting
+##Cahier des Charges
 
-## Module 2 - Mail
-  * #### Installation
-  * #### Configuration
-  * #### Maintenance
-  * #### Validation/Monitoring
-  * #### Troubleshooting
+###Mise en place d'un serveur Web
+* Un site de vente en B2B (b2b.woodytoys.be)
+* Un site de vitrine présentant ses produits (www.woodytoys.be)
+* Réseau intranet accessible depuis le réseau interne (pour la gestion en général)
+###Mise en place d'un serveur DNS
+* SOA accessible depuis l'extérieur
+* Résolveur accessible uniquement au réseau interne
+###Mise en place d'un serveur Mail
+* Adresse mail pour chaque employé (nom.prenom@woodytoys.be)
+* Adresses mail génériques : 
+** contact@woodytoys.be redirigée chez la secrétaire
+** b2b@woodytoys.be redirigée chez les commerciaux 
+###Mise en place de la VoIP
 
-## Module 3 - VoIP
-  * #### Installation
-  * #### Configuration
-  * #### Maintenance
-  * #### Validation/Monitoring
-  * #### Troubleshooting
+
+
 
