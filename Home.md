@@ -32,6 +32,7 @@
 ### Commentaires : 
 * Chaque serveur dans la DMZ représente en réalité un service qui tournera sur nos serveurs OVH. Ces services sont : Web (vitrine, vente, et intranet), DNS (SOA interne et externe, et résolveur), Mail et VoIP
 * Le serveur hébergeant la base de données ne se situe pas dans la DMZ car celui ci ne doit pas (et ne peut pas) être contacté depuis l'extérieur
+* Le serveur hébergeant la base de données est connecté au site B2B (pour la vente) et à l'intranet (pour la gestion)
 * Les différents départements sont intégrés via différents VLANS (Atelier, Comptabilité, Commerciaux, et Direction)
 
  
