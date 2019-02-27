@@ -3,17 +3,17 @@
 ## Cahier des Charges
 
 ### Mise en place d'un serveur Web
-* Un site de vente en B2B (b2b.woodytoys.be)
-* Un site de vitrine présentant ses produits (www.woodytoys.be)
+* Un site de vente en B2B (b2b.wt1.ephec-ti.be)
+* Un site de vitrine présentant ses produits (www.wt1.ephec-ti.be)
 * Réseau intranet accessible depuis le réseau interne (pour la gestion en général)
 ### Mise en place d'un serveur DNS
 * SOA accessible depuis l'extérieur (donc interne et externe)
 * Résolveur accessible uniquement au réseau interne
 ### Mise en place d'un serveur Mail
-* Adresse mail pour chaque employé (nom.prenom@woodytoys.be)
+* Adresse mail pour chaque employé (nom.prenom@wt1.ephec-ti.be)
 * Adresses mail génériques : 
-* contact@woodytoys.be redirigée chez la secrétaire
-* b2b@woodytoys.be redirigée chez les commerciaux 
+* contact@wt1.ephec-ti.be redirigée chez la secrétaire
+* b2b@wt1.ephec-ti.be redirigée chez les commerciaux 
 ### Mise en place de la VoIP
 * Ajout d'un service de VoIP
 * L'entreprise doit être accessible depuis Internet (les appels doivent aboutir sur le poste de la secrétaire)
