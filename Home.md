@@ -29,6 +29,10 @@
 
 ![Diagramme Logique](https://i.imgur.com/4Exq3Lo.png)
 
+## Schéma physique
+ 
+![https://i.imgur.com/VstlJCj.png](Schéma physique)
+
 ### Commentaires : 
 * Chaque serveur dans la DMZ représente en réalité un service qui tournera sur nos serveurs VPS. Ces services sont : Web (vitrine, vente, et intranet), DNS (SOA interne et externe, et résolveur), Mail et VoIP
 * Le serveur hébergeant la base de données ne se situe pas dans la DMZ car celui ci ne doit pas (et ne peut pas) être contacté depuis l'extérieur
