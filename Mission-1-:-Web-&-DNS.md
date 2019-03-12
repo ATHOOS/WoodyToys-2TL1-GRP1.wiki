@@ -4,7 +4,7 @@
 #### Fichiers et installations
 * [Fichiers DNS](https://github.com/ATHOOS/WoodyToys-2TL1-GRP1/tree/master/dns)
 * [Configuration DNS](https://github.com/ATHOOS/WoodyToys-2TL1-GRP1/wiki/Configutation-DNS)
-*Se placer dans le dossier dans lequel se situe le docker-compose.yml et taper la commande
+* Se placer dans le dossier dans lequel se situe le docker-compose.yml et taper la commande
 `docker-compose up --build -d`
 ### Web
 #### Fichiers et installations
