@@ -27,7 +27,7 @@
 
 ## Schéma logique 
 
-![Diagramme Logique](https://imgur.com/a/ANLqrxl)
+![Diagramme Logique](https://i.imgur.com/HzLFq1V.png)
 
 ## Schéma physique
  
