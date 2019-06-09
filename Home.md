@@ -39,6 +39,7 @@
 * Le serveur hébergeant la base de données est connecté au site B2B (pour la vente) et à l'intranet (pour la gestion)
 * Les différents départements sont intégrés via différents VLANS (Atelier, Comptabilité, Commerciaux, et Direction)
 * Dans le VLAN direction, la secrétaire est représentée par un softphone
+* Chacun des ports indiqués sont les ports ouverts sur les containers Docker
 
  
 
