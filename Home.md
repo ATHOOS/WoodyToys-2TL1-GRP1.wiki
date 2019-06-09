@@ -27,11 +27,11 @@
 
 ## Schéma logique 
 
-![Diagramme Logique](https://imgur.com/8GmdU8A.png)
+![Diagramme Logique](https://i.imgur.com/5WPDBDJ.png)
 
 ## Schéma physique
  
-![Schéma physique](https://imgur.com/zYG9diJ.png)
+![Schéma physique](https://i.imgur.com/YIKICUz.png)
 
 ### Commentaires : 
 * Chaque serveur dans la DMZ représente en réalité un service qui tournera sur nos serveurs VPS. Ces services sont : Web (vitrine, vente, et intranet), DNS (SOA interne et externe, et résolveur), Mail et VoIP
