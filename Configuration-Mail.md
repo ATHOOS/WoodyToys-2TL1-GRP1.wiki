@@ -13,7 +13,7 @@ Pour ajouter un compte mail :
 
    `<nouvelle-adresse-email>@wt1.ephec-ti.be:<hash-récupéré-à-l'action-précédente>`
 * Sauver le fichier 
-* Relaod le service Dovecot 
+* Reload le service Dovecot 
 
    `service dovecot reload`
 
